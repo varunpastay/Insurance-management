@@ -1,0 +1,111 @@
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f4f6f8;
+	margin: 0;
+	padding: 0;
+	color: #222;
+}
+
+.topbar {
+	background-color: #1d4e89;
+	color: white;
+	padding: 15px 30px;
+}
+
+.topbar a {
+	color: white;
+	text-decoration: none;
+	margin-right: 20px;
+	font-weight: bold;
+}
+
+.container {
+	max-width: 900px;
+	margin: 30px auto;
+	background-color: white;
+	padding: 25px;
+	border-radius: 8px;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+h1, h2 {
+	color: #1d4e89;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 15px;
+}
+
+th, td {
+	border: 1px solid #ddd;
+	padding: 8px 10px;
+	text-align: left;
+}
+
+th {
+	background-color: #1d4e89;
+	color: white;
+}
+
+tr:nth-child(even) {
+	background-color: #f2f2f2;
+}
+
+input[type=text], input[type=email], input[type=password], input[type=number], textarea, select {
+	width: 100%;
+	padding: 8px;
+	margin: 6px 0 14px 0;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	box-sizing: border-box;
+}
+
+label {
+	font-weight: bold;
+}
+
+button, .btn {
+	background-color: #1d4e89;
+	color: white;
+	border: none;
+	padding: 8px 16px;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 14px;
+	text-decoration: none;
+	display: inline-block;
+}
+
+button:hover, .btn:hover {
+	background-color: #163d6d;
+}
+
+.btn-danger {
+	background-color: #b02a2a;
+}
+
+.btn-danger:hover {
+	background-color: #8c2020;
+}
+
+.error {
+	background-color: #fbdada;
+	color: #8c2020;
+	padding: 10px;
+	border-radius: 4px;
+	margin-bottom: 15px;
+}
+
+.success {
+	background-color: #d9f2da;
+	color: #1e6b21;
+	padding: 10px;
+	border-radius: 4px;
+	margin-bottom: 15px;
+}
+
+.form-box {
+	max-width: 400px;
+}
