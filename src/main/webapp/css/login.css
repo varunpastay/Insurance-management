@@ -1,0 +1,598 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef5ff;
+    overflow-x:hidden;
+}
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+.navbar{
+    width:92%;
+    margin:25px auto;
+    background:#fff;
+    border-radius:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    position:sticky;
+    top:20px;
+    z-index:999;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    font-size:28px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.logo i{
+    margin-right:10px;
+    font-size:30px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:45px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#444;
+    font-size:16px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#2563eb;
+}
+
+.nav-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.login-btn,
+.register-btn{
+    text-decoration:none;
+    padding:12px 28px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.login-btn{
+    border:2px solid #2563eb;
+    color:#2563eb;
+}
+
+.login-btn:hover{
+    background:#2563eb;
+    color:white;
+}
+
+.register-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.register-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 25px rgba(37,99,235,.3);
+}
+
+.active{
+    background:#2563eb;
+    color:white;
+}
+
+/* ===========================
+      MAIN SECTION
+=========================== */
+
+.login-section{
+    width:92%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+/* ===========================
+      LEFT SIDE
+=========================== */
+
+.left-side{
+    width:55%;
+    position:relative;
+}
+
+.tag{
+    display:inline-block;
+    background:#dbeafe;
+    color:#2563eb;
+    padding:10px 20px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.hero-content h1{
+    font-size:62px;
+    line-height:76px;
+    color:#111827;
+    font-weight:700;
+}
+
+.hero-content span{
+    color:#2563eb;
+}
+
+.hero-content p{
+    margin-top:25px;
+    font-size:19px;
+    color:#64748b;
+    line-height:34px;
+    width:90%;
+}
+
+/* ===========================
+       FEATURES
+=========================== */
+
+.features{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.feature{
+    display:flex;
+    align-items:center;
+    font-size:17px;
+    color:#374151;
+    font-weight:500;
+}
+
+.feature i{
+    color:#22c55e;
+    margin-right:10px;
+    font-size:18px;
+}
+
+/* ===========================
+      HERO IMAGE
+=========================== */
+.hero-image{
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    height:650px;
+    margin-top:20px;
+    overflow:visible;
+    animation:floatImage 4s ease-in-out infinite;
+}
+
+.hero-image img{
+    height:100%;
+    width:auto;
+    max-width:100%;
+    object-fit:contain;
+    object-position:bottom center;
+    transition:.3s ease;
+}
+
+.hero-image img:hover{
+    transform:scale(1.02);
+}
+
+/* ===========================
+       RIGHT SIDE
+=========================== */
+
+.right-side{
+    width:45%;
+    display:flex;
+    justify-content:center;
+}
+
+/*=========================================
+        LOGIN CARD
+=========================================*/
+
+.login-card{
+    width:100%;
+    max-width:520px;
+    min-height:650px;
+    background:#ffffff;
+    border-radius:30px;
+    padding:50px;
+    box-shadow:0 20px 50px rgba(0,0,0,.08);
+    border:1px solid #edf2f7;
+    animation:slideUp .8s ease;
+}
+
+.card-header{
+    margin-bottom:35px;
+}
+
+.card-header h2{
+    font-size:34px;
+    color:#111827;
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+.card-header p{
+    color:#64748b;
+    line-height:28px;
+    font-size:16px;
+}
+
+/*=========================================
+      SUCCESS & ERROR
+=========================================*/
+
+.error{
+    background:#fee2e2;
+    color:#dc2626;
+    padding:14px;
+    border-radius:12px;
+    margin-bottom:20px;
+    font-size:15px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.success{
+    background:#dcfce7;
+    color:#15803d;
+    padding:14px;
+    border-radius:12px;
+    margin-bottom:20px;
+    font-size:15px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/*=========================================
+          INPUT BOX
+=========================================*/
+
+.input-box{
+    margin-bottom:25px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:10px;
+    color:#374151;
+    font-size:15px;
+    font-weight:600;
+}
+
+.input-field{
+    display:flex;
+    align-items:center;
+    background:#f8fafc;
+    border:2px solid transparent;
+    border-radius:15px;
+    padding:0 18px;
+    transition:.3s;
+}
+
+.input-field:hover{
+    border-color:#93c5fd;
+}
+
+.input-field:focus-within{
+    border-color:#2563eb;
+    background:white;
+}
+
+.input-field i{
+    color:#64748b;
+    font-size:18px;
+    margin-right:12px;
+}
+
+.input-field input{
+    width:100%;
+    height:58px;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:16px;
+    color:#111827;
+}
+
+.input-field input::placeholder{
+    color:#94a3b8;
+}
+
+/*=========================================
+         OPTIONS
+=========================================*/
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:10px 0 30px;
+    font-size:14px;
+}
+
+.options label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#475569;
+}
+
+.options input{
+    accent-color:#2563eb;
+}
+
+.options a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:600;
+}
+
+.options a:hover{
+    text-decoration:underline;
+}
+
+/*=========================================
+         LOGIN BUTTON
+=========================================*/
+
+.login-button{
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:16px;
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.login-button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 30px rgba(37,99,235,.35);
+}
+
+/*=========================================
+       REGISTER TEXT
+=========================================*/
+
+.register-text{
+    margin-top:28px;
+    text-align:center;
+    color:#64748b;
+    font-size:15px;
+}
+
+.register-text a{
+    color:#2563eb;
+    font-weight:700;
+    text-decoration:none;
+}
+
+.register-text a:hover{
+    text-decoration:underline;
+}
+
+/*=========================================
+        ANIMATIONS
+=========================================*/
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes floatImage{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/*=========================================
+        BUTTON EFFECTS
+=========================================*/
+
+.login-button:active{
+    transform:scale(.98);
+}
+
+/*=========================================
+          SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#eef5ff;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#1d4ed8;
+}
+
+/*=========================================
+        TABLET VIEW
+=========================================*/
+
+@media(max-width:1100px){
+
+.login-section{
+    flex-direction:column;
+    padding:30px 0;
+}
+
+.left-side{
+    width:100%;
+    text-align:center;
+}
+
+.hero-content p{
+    width:100%;
+}
+
+.features{
+    grid-template-columns:1fr 1fr;
+}
+
+.hero-image{
+    height:420px;
+    flex:none;
+}
+
+.right-side{
+    width:100%;
+    margin-top:30px;
+}
+
+.login-card{
+    max-width:550px;
+}
+
+}
+
+/*=========================================
+        MOBILE NAVBAR
+=========================================*/
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    gap:20px;
+    border-radius:25px;
+    padding:20px;
+}
+
+.nav-links{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.nav-buttons{
+    width:100%;
+    justify-content:center;
+}
+
+.hero-content h1{
+    font-size:42px;
+    line-height:52px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+.features{
+    grid-template-columns:1fr;
+}
+
+.hero-image{
+    height:320px;
+}
+
+.login-card{
+    padding:30px;
+}
+
+}
+
+/*=========================================
+        SMALL MOBILE
+=========================================*/
+
+@media(max-width:500px){
+
+.navbar{
+    width:96%;
+}
+
+.logo{
+    font-size:24px;
+}
+
+.hero-content h1{
+    font-size:34px;
+    line-height:44px;
+}
+
+.tag{
+    font-size:12px;
+}
+
+.login-card{
+    padding:25px;
+}
+
+.card-header h2{
+    font-size:28px;
+}
+
+.input-field{
+    height:55px;
+}
+
+.input-field input{
+    height:55px;
+}
+
+.login-button{
+    height:55px;
+}
+
+}

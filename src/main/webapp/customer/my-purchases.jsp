@@ -4,17 +4,26 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>My Purchases</title>
+<meta charset="UTF-8">
+<title>NexSure | My Purchases</title>
 <link rel="stylesheet" type="text/css" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 <body>
 
 	<div class="topbar">
-		<a href="policies">Insurance Portal</a>
-		<a href="policies">Browse policies</a>
-		<a href="my-purchases">My purchases</a>
-		<a href="logout">Logout</a>
-	</div>
+    <a href="policies" class="brand"><i class="fa-solid fa-shield-halved"></i> NexSure</a>
+    <div class="nav-links">
+        <a href="policies">Browse policies</a>
+        <a href="my-purchases">My purchases</a>
+    </div>
+    <div class="nav-actions">
+        <a href="logout" class="logout">Logout</a>
+    </div>
+</div>
 
 	<div class="container">
 		<h1>My purchases</h1>
@@ -35,7 +44,6 @@
 				for (int i = 0; i < purchaseList.size(); i++) {
 					Purchase purchase = purchaseList.get(i);
 
-					// look up the policy name by looping through the policy list
 					String policyName = "Unknown policy";
 					for (int j = 0; j < policyList.size(); j++) {
 						Policie policy = policyList.get(j);
@@ -43,12 +51,16 @@
 							policyName = policy.getPolicy_name();
 						}
 					}
+
+					String status = purchase.getStatus();
+					String badgeClass = "ACTIVE".equals(status) ? "badge-active"
+							: "CANCELLED".equals(status) ? "badge-cancelled" : "badge-expired";
 			%>
 			<tr>
 				<td><%= policyName %></td>
 				<td><%= purchase.getPurchase_date() %></td>
 				<td><%= purchase.getExpiry_date() %></td>
-				<td><%= purchase.getStatus() %></td>
+				<td><span class="badge <%= badgeClass %>"><%= status %></span></td>
 			</tr>
 			<%
 				}

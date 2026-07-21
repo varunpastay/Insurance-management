@@ -4,19 +4,28 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Manage Policies</title>
+<meta charset="UTF-8">
+<title>NexSure | Manage Policies</title>
 <link rel="stylesheet" type="text/css" href="../css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 <body>
 
 	<div class="topbar">
-		<a href="dashboard.jsp">Insurance Portal - Admin</a>
-		<a href="categories">Categories</a>
-		<a href="policies">Policies</a>
-		<a href="purchases">Purchases</a>
-		<a href="users">Users</a>
-		<a href="../logout">Logout</a>
-	</div>
+    <a href="dashboard.jsp" class="brand"><i class="fa-solid fa-shield-halved"></i> NexSure Admin</a>
+    <div class="nav-links">
+        <a href="categories">Categories</a>
+        <a href="policies">Policies</a>
+        <a href="purchases">Purchases</a>
+        <a href="users">Users</a>
+    </div>
+    <div class="nav-actions">
+        <a href="../logout" class="logout">Logout</a>
+    </div>
+</div>
 
 	<div class="container">
 		<h1>Manage policies</h1>
@@ -76,6 +85,7 @@
 			<%
 				for (int i = 0; i < policyList.size(); i++) {
 					Policie policy = policyList.get(i);
+					String badgeClass = "ACTIVE".equals(policy.getStatus()) ? "badge-active" : "badge-expired";
 			%>
 			<tr>
 				<td><%= policy.getPolicy_name() %></td>
@@ -83,7 +93,7 @@
 				<td><%= policy.getPremium_amount() %></td>
 				<td><%= policy.getCoveage_amount() %></td>
 				<td><%= policy.getDuration_months() %></td>
-				<td><%= policy.getStatus() %></td>
+				<td><span class="badge <%= badgeClass %>"><%= policy.getStatus() %></span></td>
 				<td><a class="btn btn-danger"
 					href="policies?action=delete&policyId=<%= policy.getPolicy_id() %>"
 					onclick="return confirm('Delete this policy?');">Delete</a></td>

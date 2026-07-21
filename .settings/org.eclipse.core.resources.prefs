@@ -1,2 +1,8 @@
 eclipse.preferences.version=1
+encoding//src/main/webapp/admin/categories.jsp=UTF-8
+encoding//src/main/webapp/admin/dashboard.jsp=UTF-8
+encoding//src/main/webapp/admin/policies.jsp=UTF-8
+encoding//src/main/webapp/admin/purchases.jsp=UTF-8
+encoding//src/main/webapp/admin/users.jsp=UTF-8
+encoding//src/main/webapp/login.jsp=UTF-8
 encoding/<project>=UTF-8
