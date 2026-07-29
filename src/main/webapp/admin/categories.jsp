@@ -9,7 +9,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
 </head>
 <body>
 
@@ -20,6 +19,7 @@
         <a href="policies">Policies</a>
         <a href="purchases">Purchases</a>
         <a href="users">Users</a>
+        <a href="claims">Claims</a>
     </div>
     <div class="nav-actions">
         <a href="../logout" class="logout">Logout</a>
@@ -31,6 +31,7 @@
 
 		<h2>Add category</h2>
 		<form action="categories" method="post" class="form-box">
+		
 			<label>Category name</label>
 			<input type="text" name="categoryName" required="required">
 

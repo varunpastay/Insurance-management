@@ -18,6 +18,8 @@
     <div class="nav-links">
         <a href="policies">Browse policies</a>
         <a href="my-purchases">My purchases</a>
+               <a href="my-claims">My claims</a>
+        
     </div>
     <div class="nav-actions">
         <a href="logout" class="logout">Logout</a>

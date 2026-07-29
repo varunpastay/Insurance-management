@@ -18,6 +18,7 @@
         <a href="policies">Policies</a>
         <a href="purchases">Purchases</a>
         <a href="users">Users</a>
+        <a href="claims">Claims</a>
     </div>
     <div class="nav-actions">
         <a href="../logout" class="logout">Logout</a>

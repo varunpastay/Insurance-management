@@ -42,9 +42,9 @@ public class Test {
 //		System.out.println("data added successfully");
 
 		// 2.findById
-//		System.out.println("enter the user id");
-//		User u1 = udao.findById(sc.nextInt());
-//		System.out.println(u1);
+		System.out.println("enter the user id");
+		User u1 = udao.findById(sc.nextInt());
+		System.out.println(u1);
 
 		// 3.findAll
 //		List<User> res = udao.findAll();

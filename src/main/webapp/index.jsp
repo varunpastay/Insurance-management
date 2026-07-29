@@ -9,170 +9,154 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link
+	href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+	rel="stylesheet">
 
 <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 </head>
 
 <body>
 
-<!-- ================= NAVBAR ================= -->
+	<!-- ================= NAVBAR ================= -->
 
-<nav>
+	<nav>
 
-<div class="logo">
+		<div class="logo">
 
-<i class="fa-solid fa-shield-halved"></i>
+			<i class="fa-solid fa-shield-halved"></i> <span>NexSure</span>
 
-<span>NexSure</span>
+		</div>
 
-</div>
+		<ul>
 
-<ul>
+			<li><a href="index.jsp">Home</a></li>
 
-<li><a href="index.jsp">Home</a></li>
+			<li><a href="#">Insurance</a></li>
 
-<li><a href="#">Insurance</a></li>
+			<li><a href="#">About</a></li>
 
-<li><a href="#">About</a></li>
+			<li><a href="#">Contact</a></li>
 
-<li><a href="#">Contact</a></li>
+		</ul>
 
-</ul>
+		<div class="nav-buttons">
 
-<div class="nav-buttons">
+			<a href="login.jsp" class="login-btn">Login</a> <a
+				href="register.jsp" class="register-btn">Register</a>
 
-<a href="login.jsp" class="login-btn">Login</a>
+		</div>
 
-<a href="register.jsp" class="register-btn">Register</a>
+	</nav>
 
-</div>
+	<!-- ================= HERO ================= -->
 
-</nav>
+	<section class="hero">
 
-<!-- ================= HERO ================= -->
+		<div class="hero-left">
 
-<section class="hero">
+			<h1>
 
-<div class="hero-left">
+				Insurance Made <span>Simple.</span> <br> Protection Made
+				Smarter.
 
-<h1>
+			</h1>
 
-Insurance Made <span>Simple.</span>
+			<p>Compare, purchase and manage all your insurance policies in
+				one secure digital platform.</p>
 
-<br>
+			<div class="hero-buttons">
 
-Protection Made Smarter.
+				<a href="register.jsp" class="primary-btn"> Get Started </a> <a
+					href="login.jsp" class="secondary-btn"> Login </a>
 
-</h1>
+			</div>
 
-<p>
+		</div>
 
-Compare, purchase and manage all your insurance
+		<div class="hero-right">
 
-policies in one secure digital platform.
+			<img
+				src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700"
+				alt="Insurance">
 
-</p>
+		</div>
 
-<div class="hero-buttons">
+	</section>
 
-<a href="register.jsp" class="primary-btn">
+	<!-- ================= CATEGORY ================= -->
 
-Get Started
+	<section class="categories">
 
-</a>
+		<h2>Explore Insurance Plans</h2>
 
-<a href="login.jsp" class="secondary-btn">
+		<div class="card-container">
 
-Login
+			<div class="card">
 
-</a>
+				<i class="fa-solid fa-car"></i>
 
-</div>
+				<h3>Car Insurance</h3>
 
-</div>
+				<p>Affordable plans with quick claim settlement.</p>
 
-<div class="hero-right">
+			</div>
 
-<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700" alt="Insurance">
+			<div class="card">
 
-</div>
+				<i class="fa-solid fa-motorcycle"></i>
 
-</section>
+				<h3>Bike Insurance</h3>
 
-<!-- ================= CATEGORY ================= -->
+				<p>Protect your two-wheeler at low premiums.</p>
 
-<section class="categories">
+			</div>
 
-<h2>Explore Insurance Plans</h2>
+			<div class="card">
 
-<div class="card-container">
+				<i class="fa-solid fa-heart-pulse"></i>
 
-<div class="card">
+				<h3>Health Insurance</h3>
 
-<i class="fa-solid fa-car"></i>
+				<p>Cashless hospitalization across India.</p>
 
-<h3>Car Insurance</h3>
+			</div>
 
-<p>Affordable plans with quick claim settlement.</p>
+			<div class="card">
 
-</div>
+				<i class="fa-solid fa-user-shield"></i>
 
-<div class="card">
+				<h3>Life Insurance</h3>
 
-<i class="fa-solid fa-motorcycle"></i>
+				<p>Secure your family's future.</p>
 
-<h3>Bike Insurance</h3>
+			</div>
 
-<p>Protect your two-wheeler at low premiums.</p>
+			<div class="card">
 
-</div>
+				<i class="fa-solid fa-plane"></i>
 
-<div class="card">
+				<h3>Travel Insurance</h3>
 
-<i class="fa-solid fa-heart-pulse"></i>
+				<p>Travel safely with worldwide coverage.</p>
 
-<h3>Health Insurance</h3>
+			</div>
 
-<p>Cashless hospitalization across India.</p>
+			<div class="card">
 
-</div>
+				<i class="fa-solid fa-house"></i>
 
-<div class="card">
+				<h3>Home Insurance</h3>
 
-<i class="fa-solid fa-user-shield"></i>
+				<p>Protect your home against uncertainties.</p>
 
-<h3>Life Insurance</h3>
+			</div>
 
-<p>Secure your family's future.</p>
+		</div>
 
-</div>
-
-<div class="card">
-
-<i class="fa-solid fa-plane"></i>
-
-<h3>Travel Insurance</h3>
-
-<p>Travel safely with worldwide coverage.</p>
-
-</div>
-
-<div class="card">
-
-<i class="fa-solid fa-house"></i>
-
-<h3>Home Insurance</h3>
-
-<p>Protect your home against uncertainties.</p>
-
-</div>
-
-</div>
-
-</section>
+	</section>
 
 </body>
 </html>
